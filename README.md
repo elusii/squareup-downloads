@@ -2,6 +2,7 @@
 
 A minimalist auto-battler for two players.
 
+- **[Play in your browser](https://elusii.github.io/squareup-downloads/)** (nothing to install; the first load is about 40 MB)
 - **[Download for Windows](https://github.com/elusii/squareup-downloads/releases/latest/download/SquareUp_Windows.exe)**
 - **[Download for Mac](https://github.com/elusii/squareup-downloads/releases/latest/download/SquareUp_macOS.zip)** (Intel and Apple Silicon)
 
